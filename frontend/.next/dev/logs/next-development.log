@@ -1,0 +1,177 @@
+[00:00:02.301] Server  LOG      ✓ Ready in 1566ms
+[00:11:49.803] Server  LOG      ✓ Compiled in 748ms
+[00:12:04.289] Server  LOG      ✓ Compiled in 606ms
+[00:12:04.298] Browser LOG     Refreshing page data due to server-side change
+[00:12:06.154] Server  ERROR    ⨯ ReferenceError: err is not defined
+[00:12:09.474] Browser ERROR   uncaughtError: ReferenceError: err is not defined
+[00:15:09.212] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:15:09.226] Server  LOG      ✓ Compiled in 426ms
+[00:15:09.460] Server  ERROR    ⨯ ReferenceError: err is not defined
+[00:15:10.028] Browser ERROR   uncaughtError: ReferenceError: err is not defined
+[00:15:20.716] Server  LOG      ✓ Compiled in 384ms
+[00:15:52.310] Server  LOG      ✓ Compiled in 656ms
+[00:16:01.554] Server  ERROR    ⨯ ReferenceError: err is not defined
+[00:16:02.004] Browser ERROR   uncaughtError: ReferenceError: err is not defined
+[00:16:06.164] Server  ERROR    ⨯ ReferenceError: err is not defined
+[00:16:06.441] Browser ERROR   uncaughtError: ReferenceError: err is not defined
+[00:17:07.572] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:07.758] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:17:19.663] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <PagesDevOverlayBridge>
+      <PagesDevOverlayErrorBoundary>
+        <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+          <App pageProps={{}} Component={function Login} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+            <Login>
+              <Navbar>
+              <main className="min-h-scre...">
+                <div className="card w-ful...">
+                  <h2>
+                  <form onSubmit={function submit} className="space-y-4">
+                    <div>
+                      <label>
+                      <input
+                        type="email"
+                        value=""
+                        onChange={function onChange}
+                        placeholder="Enter your email"
+-                       fdprocessedid="4qpqaj"
+                      >
+                    <div>
+                      <label>
+                      <input
+                        type="password"
+                        value=""
+                        onChange={function onChange}
+                        placeholder="Enter your password"
+-                       fdprocessedid="l54r0h"
+                      >
+                    <button
+                      className="btn-gradient w-full mt-4"
+-                     fdprocessedid="vtok9o"
+                    >
++                     Login
+          ...
+
+[00:19:10.436] Server  LOG      ✓ Compiled in 411ms
+[00:19:54.621] Server  LOG      ✓ Compiled in 149ms
+[00:20:04.550] Server  LOG      ✓ Compiled in 86ms
+[00:27:46.317] Server  LOG      ✓ Compiled in 1048ms
+[00:27:56.180] Server  LOG      ✓ Compiled in 168ms
+[00:28:05.715] Server  LOG      ✓ Compiled in 818ms
+[00:28:15.253] Server  LOG      ✓ Compiled in 174ms
+[00:28:42.814] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <PagesDevOverlayErrorBoundary>
+      <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+        <App pageProps={{}} Component={function Dashboard} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+          <Dashboard>
+            <Navbar>
+              <nav className="py-4 px-8 ...">
+                <h1>
+                <div className="flex gap-6...">
+                  <LinkComponent href="/dashboard" className="hover:text...">
+                    <a
+                      className="hover:text-cyan-300 transition-colors"
+                      ref={function}
+                      onClick={function onClick}
+                      onMouseEnter={function onMouseEnter}
+                      onTouchStart={function onTouchStart}
++                     href="/dashboard"
+-                     href="/"
+                    >
++                     Dashboard
+-                     Login
+                  ...
+            ...
+        ...
+
+[00:28:53.443] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <PagesDevOverlayErrorBoundary>
+      <PathnameContextProviderAdapter router={{sdc:{},sbc:{}, ...}} isAutoExport={true}>
+        <App pageProps={{}} Component={function Login} err={undefined} router={{sdc:{},sbc:{}, ...}}>
+          <Login>
+            <Navbar>
+              <nav className="py-4 px-8 ...">
+                <h1>
+                <div className="flex gap-6...">
+                  <LinkComponent href="/dashboard" className="hover:text...">
+                    <a
+                      className="hover:text-cyan-300 transition-colors"
+                      ref={function}
+                      onClick={function onClick}
+                      onMouseEnter={function onMouseEnter}
+                      onTouchStart={function onTouchStart}
++                     href="/dashboard"
+-                     href="/"
+                    >
++                     Dashboard
+-                     Login
+                  ...
+            ...
+        ...
+
+[00:29:43.701] Server  LOG      ✓ Compiled in 477ms
+[00:30:13.489] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3MjI1MSwiZXhwIjoxNzYzMjc3MDUxfQ.Tvmj0oGVtaHKBYCA05gBiJA_dwAhrhBOJt8TvTrZmHY","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:693:25)","status":404}
+[00:30:13.489] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3MjI1MSwiZXhwIjoxNzYzMjc3MDUxfQ.Tvmj0oGVtaHKBYCA05gBiJA_dwAhrhBOJt8TvTrZmHY","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:693:25)","status":404}
+[00:33:39.290] Server  LOG      ✓ Compiled in 790ms
+[00:33:47.957] Server  LOG      ✓ Compiled in 542ms
+[00:34:09.019] Server  LOG      ✓ Compiled in 131ms
+[00:44:24.524] Server  LOG      ✓ Compiled in 831ms
+[00:44:53.774] Server  LOG      ✓ Compiled in 432ms
+[00:45:02.294] Server  LOG      ✓ Compiled in 435ms
+[00:45:53.321] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3MzcxMCwiZXhwIjoxNzYzMjc4NTEwfQ.Ozorny40bXdjbwlwFr4jc8LnI0Oy89r9613NOsQT8qQ","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:45:53.321] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3MzcxMCwiZXhwIjoxNzYzMjc4NTEwfQ.Ozorny40bXdjbwlwFr4jc8LnI0Oy89r9613NOsQT8qQ","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:46:39.271] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3Mzc1NywiZXhwIjoxNzYzMjc4NTU3fQ.Glkk0mU3rY1NHmXrfU9gYvS0wDq3e0eNFu_EqQwYkwE","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:46:39.271] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3Mzc1NywiZXhwIjoxNzYzMjc4NTU3fQ.Glkk0mU3rY1NHmXrfU9gYvS0wDq3e0eNFu_EqQwYkwE","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:48:03.079] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3Mzg1MCwiZXhwIjoxNzYzMjc4NjUwfQ.1PYmlP19qwyhvHDgllQ9S5vogw_uF7xs97BY5KAnPeg","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:48:03.080] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3Mzg1MCwiZXhwIjoxNzYzMjc4NjUwfQ.1PYmlP19qwyhvHDgllQ9S5vogw_uF7xs97BY5KAnPeg","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:54:59.152] Server  LOG      ✓ Compiled in 686ms
+[00:55:11.266] Server  LOG      ✓ Compiled in 365ms
+[00:55:22.903] Server  LOG      ✓ Compiled in 265ms
+[00:55:49.548] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3NDMxMCwiZXhwIjoxNzYzMjc5MTEwfQ.FuXCiuFfj1Jsq2ig1KOZDoplpOKTfxGKmWwltQJi9aU","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:55:49.549] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3NDMxMCwiZXhwIjoxNzYzMjc5MTEwfQ.FuXCiuFfj1Jsq2ig1KOZDoplpOKTfxGKmWwltQJi9aU","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:55:52.813] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3NDMxMCwiZXhwIjoxNzYzMjc5MTEwfQ.FuXCiuFfj1Jsq2ig1KOZDoplpOKTfxGKmWwltQJi9aU","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/user/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchProfile (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js:692:25)","status":404}
+[00:56:10.123] Server  LOG      ✓ Compiled in 59ms
+[00:56:19.936] Server  LOG      ✓ Compiled in 164ms
+[00:56:35.775] Server  LOG      ✓ Compiled in 152ms
+[00:59:19.070] Server  LOG      ✓ Compiled in 822ms
+[00:59:26.770] Server  LOG      ✓ Compiled in 185ms
+[00:59:34.243] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3NDM4MiwiZXhwIjoxNzYzMjc5MTgyfQ.YhBZ5feyheSdUNuY4HBl2I_kRFAm-Xdf_tnX4cDwSMY","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/users/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchUser (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js?id=%255Bproject%255D%252FOneDrive%252FDesktop%252FCRUD+APP%252Ffrontend%252Fpages%252Fprofile.js+%255Bclient%255D+%2528ecmascript%2529:34:25)","status":404}
+[00:59:34.243] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3NDM4MiwiZXhwIjoxNzYzMjc5MTgyfQ.YhBZ5feyheSdUNuY4HBl2I_kRFAm-Xdf_tnX4cDwSMY","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/users/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchUser (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js?id=%255Bproject%255D%252FOneDrive%252FDesktop%252FCRUD+APP%252Ffrontend%252Fpages%252Fprofile.js+%255Bclient%255D+%2528ecmascript%2529:34:25)","status":404}
+[01:03:13.585] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3NDM4MiwiZXhwIjoxNzYzMjc5MTgyfQ.YhBZ5feyheSdUNuY4HBl2I_kRFAm-Xdf_tnX4cDwSMY","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/users/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchUser (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js?id=%255Bproject%255D%252FOneDrive%252FDesktop%252FCRUD+APP%252Ffrontend%252Fpages%252Fprofile.js+%255Bclient%255D+%2528ecmascript%2529:34:25)","status":404}
+[01:03:13.587] Browser ERROR   {"code":"ERR_BAD_REQUEST","config":{"adapter":["xhr","http","fetch"],"allowAbsoluteUrls":true,"baseURL":"http://localhost:5000/api","env":{},"headers":{"Accept":"application/json, text/plain, */*","Authorization":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5MTAzYTIyNTVjNGRkZjIzYTJiZTEwNyIsImlhdCI6MTc2MjY3NDM4MiwiZXhwIjoxNzYzMjc5MTgyfQ.YhBZ5feyheSdUNuY4HBl2I_kRFAm-Xdf_tnX4cDwSMY","Content-Type":"application/json"},"maxBodyLength":-1,"maxContentLength":-1,"method":"get","timeout":0,"transformRequest":[null],"transformResponse":[null],"transitional":{"clarifyTimeoutError":false,"forcedJSONParsing":true,"silentJSONParsing":true},"url":"/users/profile","xsrfCookieName":"XSRF-TOKEN","xsrfHeaderName":"X-XSRF-TOKEN"},"message":"Request failed with status code 404","name":"AxiosError","stack":"AxiosError: Request failed with status code 404\n    at settle (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:1954:16)\n    at XMLHttpRequest.onloadend (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:2469:215)\n    at Axios.request (http://localhost:3000/_next/static/chunks/713e0_axios_lib_b6b0867d._.js:3273:49)\n    at async fetchUser (http://localhost:3000/_next/static/chunks/%5Broot-of-the-server%5D__765b9a61._.js?id=%255Bproject%255D%252FOneDrive%252FDesktop%252FCRUD+APP%252Ffrontend%252Fpages%252Fprofile.js+%255Bclient%255D+%2528ecmascript%2529:34:25)","status":404}

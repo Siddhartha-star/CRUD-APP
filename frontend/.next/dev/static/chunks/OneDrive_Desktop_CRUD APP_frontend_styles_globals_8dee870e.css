@@ -1,0 +1,232 @@
+/* [project]/OneDrive/Desktop/CRUD APP/frontend/styles/globals.css [client] (css) */
+.block {
+  display: block;
+}
+
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.bg-gradient-to-r {
+  --tw-gradient-position: to right in oklab;
+  background-image: linear-gradient(var(--tw-gradient-stops));
+}
+
+.bg-clip-text {
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-\[\#00eaff\] {
+  color: #00eaff;
+}
+
+.text-\[\#ff512f\] {
+  color: #ff512f;
+}
+
+.text-transparent {
+  color: #0000;
+}
+
+body {
+  color: #fff;
+  background: linear-gradient(135deg, #000428, #004e92) 0 0 / 400% 400%;
+  min-height: 100vh;
+  font-family: Poppins, sans-serif;
+  animation: 12s infinite gradientShift;
+  overflow-x: hidden;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0%;
+  }
+
+  50% {
+    background-position: 100%;
+  }
+
+  100% {
+    background-position: 0%;
+  }
+}
+
+nav {
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  background: #ffffff14;
+  border-bottom: 1px solid #fff3;
+  box-shadow: 0 4px 20px #0006;
+}
+
+nav a, nav button {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00eaff;
+  transition: all .3s;
+}
+
+.nav-btn {
+  background: linear-gradient(90deg, #00eaff, #7a00ff);
+  border-radius: 10px;
+  padding: 8px 18px;
+  font-weight: 600;
+  transition: all .3s;
+  box-shadow: 0 0 10px #7a00ff66;
+}
+
+.nav-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px #00eaffb3;
+}
+
+.center-wrapper {
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+  display: flex;
+}
+
+.card {
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  background: #ffffff14;
+  border: 1px solid #ffffff40;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  box-shadow: 0 8px 40px #0000004d;
+}
+
+input, textarea {
+  color: #fff;
+  background: #fff3;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  width: 100%;
+  max-width: 360px;
+  margin-top: 8px;
+  margin-bottom: 16px;
+  padding: 12px;
+  transition: all .3s;
+}
+
+input::-moz-placeholder {
+  color: #cfd8dc;
+  opacity: .8;
+}
+
+textarea::-moz-placeholder {
+  color: #cfd8dc;
+  opacity: .8;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #cfd8dc;
+  opacity: .8;
+}
+
+input:focus, textarea:focus {
+  background: #ffffff4d;
+  box-shadow: 0 0 12px #00eaff99;
+}
+
+.btn-gradient {
+  color: #fff;
+  background: linear-gradient(90deg, #00eaff, #7a00ff);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: 600;
+  transition: all .3s;
+  box-shadow: 0 0 12px #00eaff66;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px #00eaffcc;
+}
+
+.task-card {
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  background: #ffffff1a;
+  border: 1px solid #fff3;
+  border-radius: 15px;
+  padding: 1rem;
+  transition: transform .3s, box-shadow .3s;
+  box-shadow: 0 8px 30px #0000004d;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px #0006;
+}
+
+.task-btn {
+  color: #fff;
+  background: linear-gradient(135deg, #ff0080, #ff8c00);
+  border-radius: 8px;
+  margin-right: 8px;
+  padding: 6px 12px;
+  font-size: .85rem;
+  font-weight: 600;
+  transition: all .3s;
+}
+
+.task-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #ff8c0099;
+}
+
+/*# sourceMappingURL=OneDrive_Desktop_CRUD%20APP_frontend_styles_globals_8dee870e.css.map*/

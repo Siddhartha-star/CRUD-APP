@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* === ANIMATED BACKGROUND === */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #000428, #004e92);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* === NAVBAR === */
+nav {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+nav a,
+nav button {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00eaff;
+  transition: 0.3s;
+}
+
+.nav-btn {
+  background: linear-gradient(90deg, #00eaff, #7a00ff);
+  padding: 8px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(122, 0, 255, 0.4);
+}
+
+.nav-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(0, 234, 255, 0.7);
+}
+
+/* === FORM CONTAINERS === */
+.center-wrapper {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 420px;
+}
+
+/* === INPUTS === */
+input,
+textarea {
+  width: 100%;
+  max-width: 360px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  margin-top: 8px;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #cfd8dc;
+  opacity: 0.8;
+}
+
+input:focus,
+textarea:focus {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 12px rgba(0, 234, 255, 0.6);
+}
+
+/* === BUTTONS === */
+.btn-gradient {
+  background: linear-gradient(90deg, #00eaff, #7a00ff);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(0, 234, 255, 0.4);
+}
+
+.btn-gradient:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 25px rgba(0, 234, 255, 0.8);
+}
+
+/* === TASK CARDS === */
+.task-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* === SMALL BUTTONS (Edit/Delete) === */
+.task-btn {
+  background: linear-gradient(135deg, #ff0080, #ff8c00);
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-right: 8px;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.task-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.6);
+}

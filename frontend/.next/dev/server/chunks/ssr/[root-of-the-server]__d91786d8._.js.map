@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/bandi/OneDrive/Desktop/CRUD%20APP/frontend/pages/index.js"],"sourcesContent":["export default function Home() {\n  return (\n    <div style={{ textAlign: \"center\", marginTop: \"100px\" }}>\n      <h1>Welcome to CRUD App 👋</h1>\n      <p>Frontend (Next.js) + Backend (Express + MongoDB)</p>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,qKAAC;QAAI,OAAO;YAAE,WAAW;YAAU,WAAW;QAAQ;;0BACpD,qKAAC;0BAAG;;;;;;0BACJ,qKAAC;0BAAE;;;;;;;;;;;;AAGT","debugId":null}}]
+}
