@@ -1,26 +1,30 @@
 import express from "express";
 import mongoose from "mongoose";
-import cors from "cors";
 import dotenv from "dotenv";
+import cors from "cors";
 
 dotenv.config();
-
 const app = express();
-app.use(express.json());
+
 app.use(cors());
+app.use(express.json());
 
-const PORT = process.env.PORT || 10000;
+// ✅ Test route for Render health
+app.get("/", (req, res) => {
+  res.send("🚀 Backend running successfully!");
+});
 
-// ✅ Connect MongoDB
+// MongoDB connection
 mongoose
   .connect(process.env.MONGO_URI)
   .then(() => {
     console.log("✅ MongoDB Connected Successfully");
-    app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
+    const PORT = process.env.PORT || 10000;
+    app.listen(PORT, () =>
+      console.log(`🚀 Server running on port ${PORT}`)
+    );
   })
-  .catch((err) => console.error("❌ MongoDB Connection Error:", err));
-
-// ✅ Test Route
-app.get("/", (req, res) => {
-  res.send("Backend is running successfully!");
-});
+  .catch((err) => {
+    console.error("❌ MongoDB connection failed:", err.message);
+    process.exit(1);
+  });
